@@ -1,0 +1,10 @@
+# dépendances et build
+node_modules/
+dist/
+
+# variables locales / secrets éventuels
+.env*
+!.env.example
+
+# originaux photo (lourds — JPG/CR2, sauvegardés à part par Olivier)
+chef-d'oeuvres/

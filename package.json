@@ -1,0 +1,26 @@
+{
+  "name": "pf-photo-spring26",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Portfolio photographique immersif de Mathieu Chow, entre noir et blanc, cinema 35 mm et esthetique franco-chinoise.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "photos": "node scripts/prepare-photos.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/ma-shan-zheng": "^5.2.5",
+    "@fontsource/monsieur-la-doulaise": "^5.2.5",
+    "@fontsource/playfair-display": "^5.2.5",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.4"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.2",
+    "vite": "^7.0.0"
+  }
+}
