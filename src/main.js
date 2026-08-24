@@ -48,12 +48,6 @@ document.querySelectorAll('a[href^="#"]').forEach((a) => {
   });
 });
 
-document.querySelectorAll('[data-mail-user][data-mail-domain]').forEach((link) => {
-  const address = `${link.dataset.mailUser}@${link.dataset.mailDomain}`;
-  link.href = `mailto:${address}`;
-  if (link.classList.contains('contact-mail')) link.textContent = address;
-});
-
 /* ————— horloge façon cynx ————— */
 const clock = document.getElementById('clock');
 const tickClock = () => {
@@ -320,7 +314,7 @@ function setupScroll(hasGL) {
 
   initCroquis();
 
-  /* à propos + contact */
+  /* à propos + liens GitHub */
   gsap.from('.apropos-text > *', {
     opacity: 0,
     y: 36,

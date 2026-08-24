@@ -18,7 +18,7 @@ transition « film burn » WebGL. Direction artistique **validée par le propri�
    `.strip-inner`, `.perfs`, `.film-title`, `.film-counter`, `#burn-canvas`, `#nuit`, `#pellicule`, etc.
 6. Palette : papier `#f5f1ea`, noir `#0a0a0a`, rouge cinabre `#b3271e` (sceau uniquement —
    ne pas ajouter d'autres couleurs d'interface). Typos via variables dans `src/style.css`.
-7. Identité : le site est au nom de **Mathieu Chow**, sceau 周. L'email public du footer est assemblé côté JS via `data-mail-user` et `data-mail-domain`.
+7. Identité : le site est au nom de **Mathieu Chow**, sceau 周. Le footer renvoie vers le dépôt du site et le profil GitHub, sans adresse e-mail publique.
 
 ## Recette : ajouter une photo
 
@@ -88,7 +88,7 @@ console claire, sans bloquer le site — mais il faut corriger le chemin, pas ig
 
 | Fichier | Rôle | Risque |
 |---|---|---|
-| `index.html` | contenu : textes, photos des chapitres, bio, contact | faible |
+| `index.html` | contenu : textes, photos des chapitres, bio, liens GitHub | faible |
 | `src/main.js` | tableau `FILM` (photos pellicule) + chorégraphie GSAP/Lenis | moyen — ne toucher que `FILM` pour ajouter une photo |
 | `src/style.css` | palette, typos, tailles des photos (`.ph`, `.ph--b`, `.ph--c`) | faible |
 | `src/burn.js` | shader film burn WebGL | élevé — ne pas toucher |
