@@ -6,5 +6,5 @@ dist/
 .env*
 !.env.example
 
-# originaux photo (lourds — JPG/CR2, sauvegardés à part par Olivier)
+# originaux photo (lourds — JPG/CR2, sauvegardés à part par Mathieu)
 chef-d'oeuvres/
